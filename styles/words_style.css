@@ -1,0 +1,73 @@
+#wordsTextId {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#upBarId {
+    display: flex;
+    border: 1px solid white;
+    box-sizing: border-box;
+
+    width: 45vw;
+    height: 5vw;
+}
+
+#leftBarId {
+    display: flex;
+    border: 1px solid white;
+    box-sizing: border-box;
+    position: relative;
+
+    width: 15vw;
+    height: 30vw;
+}
+
+#rightBarId {
+    display: flex;
+    border: 1px solid white;
+    box-sizing: border-box;
+    align-items: flex-start;
+    margin-left: auto;
+    flex-direction: column;
+
+    width: 27vw;
+    height: 20vw;
+}
+
+#wordsOutputId {
+    border: 1px solid white;
+    box-sizing: border-box;
+    align-items: flex-start;
+    margin-top: 10px;
+    margin-left: 16px;
+
+    width: 25vw;
+    height: 5vw;
+}
+
+#wordsInputId {
+    margin-top: 10px;
+    width: 80%;
+    height: 10%;
+}
+
+#wordsInputLineId {
+    margin-top: 10px;
+    width: 80%;
+    height: 10%;
+}
+
+.word-chip {
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #000;
+    font-weight: bold;
+    cursor: grab;
+    user-select: none;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.word-chip:active {
+    cursor: grabbing;
+}

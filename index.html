@@ -5,9 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="logo.css">
-    <link rel="stylesheet" href="text.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/logo.css">
+    <link rel="stylesheet" href="styles/text.css">
+    <link rel="stylesheet" href="styles/menu_style.css">
+    <link rel="stylesheet" href="styles/words_style.css">
 </head>
 
 <body>
@@ -59,15 +60,20 @@
         <span class="leftShadeMenuText" id="htmlBtnId">HTML</span>
         <span class="leftShadeMenuText" id="cssBtnId">CSS</span>
         <span class="leftShadeMenuText" id="JavaScriptBtnId">Java Script</span>
+        <span class="leftShadeMenuText" id="wordsBtnId">Слова</span>
     </div>
 
     <div id="mainSiteId">
         <div class="allText" id="htmlTextId">
-            <span class="mainParagraph">HTML</span>
-            <span class="paragraph">Язык гипертекстовой разметки (HTML)</span>
+            <h1 class="mainParagraph">HTML</h1>
+            <h2 class="paragraph">Язык гипертекстовой разметки (HTML)</h2>
 
-            <img src="icons8-html-5-96.png" alt="HTML" id="HTMLPng2">
-            <span class="text">
+            <figure style="max-width: 100px;">
+                <img src="images/icons8-html-5-96.png" alt="HTML" id="HTMLPng2">
+                <figcaption>Рис. 1 — Язык HTML</figcaption>
+            </figure>
+
+            <p class="text">
                 Язык гипертекстовой разметки (HyperText Markup Language) — это стандартизированный язык разметки
                 документов,
                 используемый для создания и просмотра веб-страниц в браузере. Программы для просмотра страниц (браузеры)
@@ -78,10 +84,15 @@
                 интерактивные формы и другие объекты. Язык разметки тесно связан с языком программирования JavaScript,
                 который отвечает за интерактивность, и каскадными таблицами стилей (CSS), задающими внешний вид и макет
                 страницы.
-            </span>
-            <span class="paragraph">История и общее представление</span>
-            <img src="HTML.png" alt="HTML" id="HTMLPng1">
-            <span class="text">
+            </p>
+            <h2 class="paragraph">История и общее представление</h2>
+
+            <figure class="float_image_from_right">
+                <img src="images/HTML.png" alt="HTML" id="HTMLPng1">
+                <figcaption>Рис. 2 — синтаксис HTML</figcaption>
+            </figure>
+
+            <p class="text">
                 Язык разметки был разработан британским учёным Тимом Бернерсом-Ли в период с одна тысяча девятьсот сорок
                 восемьдесят шестого по одна тысяча девятьсот девяносто первый годы в стенах Европейской организации по
                 ядерным исследованиям в городе Женева, Швейцария. Первоначально он создавался как простой инструмент для
@@ -96,44 +107,48 @@
                 воспроизводиться программами голосового чтения. Однако со временем, под влиянием потребностей бизнеса и
                 дизайна, язык сильно изменился в сторону поддержки сложного мультимедийного контента и графического
                 оформления.
-            </span>
-            <span class="paragraph">Развитие версий</span>
-            <img src="HTML-Released-year-1.png" alt="">
-            <span class="paragraph">Стандартизация языка прошла долгий путь:</span>
-            <span class="text">
+            </p>
+            <h2 class="paragraph">Развитие версий</h2>
+            <h2 class="paragraph">Стандартизация языка прошла долгий путь:</h2>
+            <p class="text">
                 Версия два ноль — была опубликована Инженерным советом Интернета в ноябре одна тысяча девятьсот
                 девяносто
                 пятого года.
-            </span>
-            <span class="text">
+            </p>
+            <p class="text">
                 Версии три ноль и три два — версия три два, выпущенная в январе одна тысяча девятьсот девяносто седьмого
                 года, добавила официальную поддержку таблиц, обтекание картинок текстом и отображение сложных
                 математических
                 формул.
-            </span>
-            <span class="text">
+            </p>
+            <p class="text">
                 Версии четыре ноль и четыре ноль один — вышли в конце одна тысяча девятьсот девяносто седьмого и одна
                 тысяча
                 девятьсот nевяносто девятого годов соответственно. В них была проведена масштабная очистка кода: многие
                 старые элементы оформления были объявлены устаревшими, так как их функции полностью перешли к каскадным
                 таблицам стилей.
-            </span>
-            <span class="text">
+            </p>
+            <p class="text">
                 Расширяемый язык гипертекстовой разметки (XHTML) — параллельная ветка развития, основанная на строгом
                 синтаксисе Расширяемого языка разметки (XML). Работа над её второй версией была окончательно остановлена
                 в
                 две тысячи девятом году.
-            </span>
-            <span class="text">
+            </p>
+            <p class="text">
                 Пятая версия (HTML5) — официально рекомендована к применению Консорциумом Всемирной паутины в октябре
                 две
                 тысячи четырнадцатого года. Она кардинально расширила мультимедийные возможности сайтов. Последующие
                 обновления выходили до конца две тысячи восемнадцатого года. Сейчас язык развивается по модели Живого
                 стандарта (Living Standard) без присвоения новых номеров версий.
-            </span>
-            <span class="paragraph">Структура документа и правила разметки</span>
-            <img src="html-sementics-layout.png" alt="HTML" id="HTMLPng3">
-            <span class="text">
+            </p>
+            <h2 class="paragraph">Структура документа и правила разметки</h2>
+
+            <figure class="float_image_from_right">
+                <img src="images/html-sementics-layout.png" alt="HTML" id="HTMLPng3">
+                <figcaption>Рис. 3 — структура документа HTML</figcaption>
+            </figure>
+
+            <p class="text">
                 Документ представляет собой текст, внутри которого расположены элементы. Границы каждого элемента
                 обозначаются открывающим и закрывающим тегами. Регистр букв, в котором набрано имя тега, в данном языке
                 значения не имеет.
@@ -151,23 +166,33 @@
                 (например, знаки «меньше» или «больше»), используются так называемые специальные символы или сущности.
                 Они
                 всегда начинаются со знака амперсанда (например, специальная комбинация для знака авторского права).
-            </span>
+            </p>
         </div>
 
         <div class="allText" id="cssTextId">
-            <span class="mainParagraph">CSS</span>
-            <span class="paragraph">CSS: искусство превращать код в дизайн</span>
-            <img src="CSS-Released-year.png" alt="">
+            <h1 class="mainParagraph">CSS</h1>
+            <h2 class="paragraph">CSS: искусство превращать код в дизайн</h2>
 
-            <span class="text">
+            <figure style="max-width: 100px;">
+                <img src="images/360_F_75922336_Jz2QgNOx7dnRea9ZI6yQTDtn1vHq5ejF.jpg" alt="ss_syntx.png" id="cssPng1">
+                <figcaption>Рис. 1 — Язык CSS</figcaption>
+            </figure>
+
+            <p class="text">
                 Каждый раз, когда вы открываете любимый новостной портал, интернет-магазин или социальную сеть, вы
                 видите результат работы трех базовых технологий веба: HTML, CSS и JavaScript. Если HTML — это «скелет»
                 страницы, задающий её структуру и смысл, а JavaScript — «мышцы», отвечающие за интерактивность, то CSS —
                 это внешность, стиль и атмосфера сайта.
-            </span>
-            <span class="paragraph">Что такое CSS и зачем он нужен</span>
-            <img src="css-diagram.png" alt="css-diagram.png" id="cssPng2">
-            <span class="text">
+            </p>
+
+            <h2 class="paragraph">Что такое CSS и зачем он нужен</h2>
+
+            <figure class="float_image_from_right">
+                <img src="images/css-diagram.png" alt="css-diagram.png" id="cssPng2">
+                <figcaption>Рис. 2 — Синтаксис CSS</figcaption>
+            </figure>
+
+            <p class="text">
                 Аббревиатура CSS расшифровывается как Cascading Style Sheets (каскадные таблицы стилей). Технология
                 была предложена в 1994 году норвежским специалистом Хоконом Виумом Ли, чтобы решить главную проблему
                 раннего веба: разделение содержимого документа и его внешнего оформления.
@@ -175,10 +200,15 @@
                 Это делало код громоздким, запутанным и практически неподдерживаемым: чтобы изменить цвет заголовков на
                 сайте из ста страниц, нужно было вручную отредактировать каждый файл. С приходом CSS достаточно изменить
                 одну строчку в едином файле стилей, и внешний вид всего сайта обновится мгновенно.
-            </span>
-            <span class="paragraph">Зачем нужен CSS и как он работает</span>
-            <img src="69aaee8531e60e02afeb0b6f_a-1664875904378-2x.jpeg" alt="" id="cssPng3">
-            <span class="text">
+            </p>
+            <h2 class="paragraph">Зачем нужен CSS и как он работает</h2>
+
+            <figure class="float_image_from_right">
+                <img src="images/69aaee8531e60e02afeb0b6f_a-1664875904378-2x.jpeg" alt="" id="cssPng3">
+                <figcaption>Рис. 2 — Синтаксис CSS</figcaption>
+            </figure>
+
+            <p class="text">
                 Главная задача CSS — отделить визуальное оформление документа от его структуры. На заре интернета стили
                 приходилось прописывать прямо внутри HTML-тегов. Если на сайте было сто страниц и владелец решал
                 поменять цвет заголовков с красного на синий, ему приходилось вручную редактировать каждую страницу. С
@@ -190,10 +220,9 @@
                 (например, ко всем абзацам, конкретной кнопке или заголовку первого уровня). Блок объявлений,
                 заключенный в фигурные скобки, содержит набор свойств и их значений: цвет текста, размер шрифта,
                 внутренние и внешние отступы, границы, тени и многое другое.
-            </span>
-            <span class="paragraph">Почему CSS так важен сегодня</span>
-            <img src="css_syntx.png" alt="ss_syntx.png" id="cssPng1">
-            <span id="text">
+            </p>
+            <h2 class="paragraph">Почему CSS так важен сегодня</h2>
+            <p id="text">
                 Знание CSS — это базовый и обязательный навык для любого фронтенд-разработчика, веб-дизайнера или
                 верстальщика. Несмотря на кажущуюся простоту синтаксиса, глубокое понимание языка требует практики:
                 нужно учитывать особенности рендеринга в разных браузерах, следить за производительностью отрисовки
@@ -203,14 +232,19 @@
                 селекторы (например, :has(), позволяющий выбирать родительский элемент на основе его содержимого) и
                 инструменты для работы со сложной типографикой. Благодаря этому язык остается незаменимым фундаментом
                 визуального веба, превращая сухой программный код в удобные, эстетичные и интерактивные интерфейсы.
-            </span>
+            </p>
         </div>
 
         <div class="allText" id="JavaScriptTextId">
-            <span class="mainParagraph">JavaScript</span>
-            <span class="paragraph">JavaScript: язык, который вдыхает жизнь в веб-страницы</span>
-            <img src="images.png" alt="" id="JavaScriptPng3">
-            <span class="text">
+            <h1 class="mainParagraph">JavaScript</h1>
+            <h2 class="paragraph">JavaScript: язык, который вдыхает жизнь в веб-страницы</h2>
+
+            <figure style="max-width: 100px;">
+                <img src="images/javascript_plain_logo_icon_146454.png" alt="" id="JavaScriptPng1">
+                <figcaption>Рис. 1 — Язык JS</figcaption>
+            </figure>
+
+            <p class="text">
                 Если продолжить архитектурную метафору, где HTML — это прочный фундамент и стены здания, а CSS —
                 стильная отделка и освещение, то JavaScript (JS) — это электричество, лифты, система «умный дом» и все
                 механизмы, которые заставляют здание реагировать на действия жильцов. Без JavaScript веб-страница
@@ -218,10 +252,15 @@
                 открыть выпадающее меню или проверить, правильно ли заполнен пароль в форме регистрации. Сегодня это
                 один из самых популярных языков программирования в мире, без которого невозможно представить современный
                 интернет.
-            </span>
-            <span class="paragraph">Как появился JavaScript и при чем тут Java</span>
-            <img src="1754841718019.jpg" alt="" id="JavaScriptPng1">
-            <span class="text">
+            </p>
+            <h2 class="paragraph">Как появился JavaScript и при чем тут Java</h2>
+
+            <figure class="float_image_from_right">
+                <img src="images/1754841718019.jpg" alt="java-vs-javascript-infographic.png" id="JavaScriptPng2">
+                <figcaption>Рис. 1 — HTML CSS JS</figcaption>
+            </figure>
+
+            <p class="text">
                 История JavaScript началась в 1995 году, когда разработчик Брендан Эйх всего за десять дней создал новый
                 скриптовый язык для браузера Netscape Navigator. Изначально технология называлась Mocha, затем
                 LiveScript, и лишь в последний момент получила имя JavaScript. Это был чистый маркетинговый ход: в
@@ -231,10 +270,15 @@
                 и назначением. Разработчики часто шутят, что Java относится к JavaScript так же, как «сом» к «сомелье».
                 Позже язык был стандартизирован под официальным названием ECMAScript, и сегодня он ежегодно получает
                 обновления, делающие код лаконичнее и мощнее.
-            </span>
-            <span class="paragraph">Что делает JavaScript в браузере</span>
-            <img src="java-vs-javascript-infographic.png" alt="java-vs-javascript-infographic.png" id="JavaScriptPng2">
-            <span class="text">
+            </p>
+            <h2 class="paragraph">Что делает JavaScript в браузере</h2>
+
+            <figure class="float_image_from_right">
+                <img src="images/javascript-dom-text-change.png" alt="javascript-dom-text-change" id="JavaScriptPng3">
+                <figcaption>Рис. 2 — структура JS</figcaption>
+            </figure>
+
+            <p class="text">
                 Главная задача JavaScript на стороне клиента (фронтенде) — обеспечивать интерактивность. Код на JS
                 выполняется прямо в браузере пользователя, мгновенно реагируя на клики мыши, нажатия клавиш, прокрутку
                 страницы или движения пальца по сенсорному экрану.
@@ -244,9 +288,9 @@
                 фотографии и создавать сложную интерактивную графику. Именно благодаря JavaScript работают бесконечные
                 ленты новостей в соцсетях, онлайн-карты с возможностью масштабирования, калькуляторы стоимости доставки
                 и браузерные игры.
-            </span>
-            <span class="paragraph">Почему JavaScript стал стандартом индустрии</span>
-            <span class="text">
+            </p>
+            <h2 class="paragraph">Почему JavaScript стал стандартом индустрии</h2>
+            <p class="text">
                 Главный секрет успеха JavaScript — его монополия в браузере. Ни один другой язык программирования не
                 поддерживается всеми веб-браузерами по умолчанию без установки дополнительных плагинов. Кроме того, у
                 языка относительно низкий порог входа: чтобы написать первую программу, не нужно настраивать сложную
@@ -256,19 +300,30 @@
                 JS, добавляющая строгую проверку типов и защищающая код от случайных ошибок. Благодаря своей гибкости и
                 скорости развития JavaScript остается главным двигателем современного веба, превращая обычные сайты в
                 полноценные цифровые сервисы.
-            </span>
+            </p>
+        </div>
+
+        <div class="allText" id="wordsTextId">
+            <div id="upBarId">
+
+            </div>
+            <div id="leftBarId">
+
+            </div>
+            <div id="rightBarId">
+                <button id="unpackWordsBtnId">Разобрать</button>
+                <input type="text" id="wordsInputLineId">
+                <div id="wordsOutputId">
+
+                </div>
+            </div>
         </div>
     </div>
     <footer>
-        <div class="footer-content">
-            <p>&copy; 2026 Мой сайт. Все права защищены.</p>
-            <nav class="footer-nav">
-                <a href="#top">Наверх</a>
-                <a href="mailto:info@example.com">Верстка сайта 2026</a>
-            </nav>
-        </div>
+
     </footer>
     <script src="script.js"></script>
+    <script src="wordsScript.js"></script>
 </body>
 
 </html>

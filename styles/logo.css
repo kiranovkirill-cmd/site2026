@@ -1,0 +1,61 @@
+#mainLogoId {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 54px;
+  background: rgba(30, 41, 59, 0.4);
+  padding: 6px;
+  border-radius: 6px;
+  user-select: none;
+}
+
+.unit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 14px;
+  background: #1e293b;
+  border-radius: 3px;
+  padding: 0 6px;
+  border-left: 2px solid #00f2fe;
+}
+
+.bays {
+  display: flex;
+  gap: 2px;
+}
+
+.bays span {
+  width: 7px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 1px;
+}
+
+.led {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+.led.active {
+  background-color: #00ff87;
+  box-shadow: 0 0 6px #00ff87;
+}
+
+.led.blink {
+  background-color: #00ff87;
+  animation: serverPulse 0.8s infinite alternate;
+}
+
+@keyframes serverPulse {
+  0% {
+    opacity: 0.3;
+    box-shadow: none;
+  }
+
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 8px #00ff87;
+  }
+}
